@@ -55,3 +55,7 @@ mkdir build && cd build
 cmake ..
 cmake --build . --config Release
 ./StatArb_Engine
+
+**Development Note**
+
+AI tools were occasionally used during development to assist with syntax, code refinement, and mathematical calculations. The project primarily reflects my own development process, learning, and implementation efforts.
