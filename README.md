@@ -55,6 +55,7 @@ mkdir build && cd build
 cmake ..
 cmake --build . --config Release
 ./StatArb_Engine
+```
 
 **Development Note**
 
