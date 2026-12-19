@@ -60,3 +60,5 @@ cmake --build . --config Release
 **Development Note**
 
 AI tools were occasionally used during development to assist with syntax, code refinement, and mathematical calculations. The project primarily reflects my own development process, learning, and implementation efforts.
+
+Status: Completed / Archived
